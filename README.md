@@ -23,13 +23,19 @@ Latest, Week 5 (synthetic data for a grocery delivery service in Bogotá): I cle
 
 [![Repo](https://img.shields.io/badge/View%20repo-GitHub-181717?logo=github&logoColor=white)](https://github.com/ValentinaN-DataEng/8-week-sql-challenge)
 
+### PL-300 Power BI Portfolio (in progress)
+Four end-to-end Power BI projects on **Databricks (Delta) → Power BI semantic model → Power BI Service app**, built while preparing for the Microsoft PL-300 certification. The first one, a US Data Analyst job market and salary benchmark, is in progress; the other three are planned.
+
+[![Repo](https://img.shields.io/badge/View%20repo-GitHub-181717?logo=github&logoColor=white)](https://github.com/ValentinaN-DataEng/pl300-powerbi-portfolio)
+
 ---
 
-## 🏗️ Why engineering helps
+## 🏗️ Engineering experience as data work
 
-- **Reporting to decision-makers**: at Empresa de Acueducto y Alcantarillado de Bogotá I consolidated contract data, reviewed quantities and tracked KPIs for management reporting.
-- **Data quality**: as a Project Engineer at H2O Consulting I consolidate, validate and quality-check technical data for water resources and infrastructure projects.
-- **Budgets and proposals**: as a Sales Engineer at Barmesa Pumps I managed technical and financial proposals.
+- **H2O Consulting**, Project Engineer (Sep 2025 – present): automated the weekly project inventory report with Power Query, cutting preparation from **3 hours to 15 minutes**, and built a Power BI dashboard that tracks **5 projects** in one view.
+- **MAV Ingeniería Integral**, Civil Engineer (May 2024 – Sep 2025): tracked schedule and physical-progress KPIs for **7 km** of water pipeline construction in Bogotá; **70+ weekly reports** flagged **22 delays** early enough for corrective action.
+- **Empresa de Acueducto y Alcantarillado de Bogotá**, Engineering Professional (Feb – Aug 2022): consolidated data from 5 contracts into Power BI reports for 3 areas, cutting monthly reporting time by **30%**, and caught **37 quantity inconsistencies** before payment.
+- **Barmesa Pumps Colombia**, Sales Engineer (Dec 2022 – Jul 2023): managed **60+** technical and financial proposals in Excel.
 
 ---
 
@@ -49,8 +55,9 @@ Latest, Week 5 (synthetic data for a grocery delivery service in Bogotá): I cle
 
 ---
 
-## 📚 Certifications
+## 📚 Certifications and learning
 
+- **Currently preparing for Microsoft PL-300** (Power BI Data Analyst)
 - **Fundamentos profesionales del análisis de datos**: Microsoft and LinkedIn, Jul 2025
 - **IBM AI Developer**: IBM, via Coursera, May 2026
 
@@ -59,5 +66,6 @@ Latest, Week 5 (synthetic data for a grocery delivery service in Bogotá): I cle
 ## 📫 Get in touch
 
 Open to **Data Analyst, BI Analyst and Power BI Analyst** roles, hybrid or on-site in Bogotá, or remote.
+Spanish (native) · English (full professional proficiency).
 
 **[valeaguirre1603@gmail.com](mailto:valeaguirre1603@gmail.com)**. You can also find me through the LinkedIn badge at the top.
