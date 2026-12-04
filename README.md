@@ -58,7 +58,7 @@ Four end-to-end Power BI projects on **Databricks (Delta) → Power BI semantic 
 ## 📚 Certifications and learning
 
 - **Currently preparing for Microsoft PL-300** (Power BI Data Analyst)
-- **Fundamentos profesionales del análisis de datos**: Microsoft and LinkedIn, Jul 2025
+- **Career Essentials in Data Analysis**: Microsoft and LinkedIn, Jul 2025
 - **IBM AI Developer**: IBM, via Coursera, May 2026
 
 ---
