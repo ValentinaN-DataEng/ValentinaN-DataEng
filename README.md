@@ -3,8 +3,6 @@
 Data Analyst with a civil engineering background, based in Bogotá. I turn project and operations data into KPIs, dashboards and reports that managers use to make decisions.
 In about 5 years of work across engineering consulting, Bogotá's water and sewerage utility, technical sales and IT consulting, much of my job has been data work: consolidating sources, validating data, tracking KPIs and reporting to project managers and clients.
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Valentina%20Ni%C3%B1o%20Aguirre-0A66C2)](https://www.linkedin.com/in/valentina-ni%C3%B1o-16980/)
-[![Email](https://img.shields.io/badge/Email-valeaguirre1603%40gmail.com-D14836?logo=gmail&logoColor=white)](mailto:valeaguirre1603@gmail.com)
 
 ---
 
@@ -68,4 +66,4 @@ Four end-to-end Power BI projects on **Databricks (Delta) → Power BI semantic 
 Open to **Data Analyst, BI Analyst and Power BI Analyst** roles, hybrid or on-site in Bogotá, or remote.
 Spanish (native) · English (full professional proficiency).
 
-**[valeaguirre1603@gmail.com](mailto:valeaguirre1603@gmail.com)**. You can also find me through the LinkedIn badge at the top.
+Feel free to reach out through LinkedIn.
