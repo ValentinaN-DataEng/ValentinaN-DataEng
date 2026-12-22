@@ -16,8 +16,8 @@ It is built on sample data, around the questions I've seen project teams ask abo
 [![Dashboard](https://img.shields.io/badge/Open%20dashboard-Power%20BI-F2C811)](https://app.powerbi.com/view?r=eyJrIjoiY2FhZDIwYmQtZmUxNC00NTAwLTlkZjktODk1ODlkMDQ0ZDY5IiwidCI6ImRhZjc5OTBlLThhM2YtNDA5Yy05Yjc2LTJhNTQ3NTA5ODAwMCIsImMiOjR9)
 
 ### 8-Week SQL Challenge
-A self-directed SQL Server portfolio: each week is a business case study that goes from profiling and validating the data to written findings. 5 of 8 case studies are complete: customer analytics, NYC 311 service operations, subscription lifecycle, equipment rental growth and a delivery-fee policy impact analysis.
-Latest, Week 5 (synthetic data for a grocery delivery service in Bogotá): I cleaned a messy raw order export (5,754 → 5,589 orders), then measured a switch from a flat delivery fee to free delivery on orders over COP 80,000. Total revenue grew **16.1%**: the COP 5.5M in fees given up was outweighed by COP 33.9M in extra sales, and all 5 zones grew.
+A self-directed SQL Server portfolio: each week is a business case study that goes from profiling and validating the data to written findings. 6 of 8 case studies are complete: customer analytics, NYC 311 service operations, subscription lifecycle, equipment rental growth, a delivery-fee policy impact analysis and a digital funnel and campaign analysis.
+Latest, Week 6 (synthetic data for an online coffee shop in Bogotá): I validated an event log of 900 visits and 3,375 events, then measured its conversion funnel, products and campaigns. **19%** of visits end in a purchase, and the biggest leak is the product page: 58% of visits that view a product never add one to the cart. The Black Friday campaign converted at **2.7×** the rate of normal days (37.0% vs 13.5%).
 
 [![Repo](https://img.shields.io/badge/View%20repo-GitHub-181717?logo=github&logoColor=white)](https://github.com/ValentinaN-DataEng/8-week-sql-challenge)
 
